@@ -2,7 +2,7 @@
 
 ## 英语
 
-- [ ] 雅思5分
+- [ ] 雅思 5 分
 - [ ] 时态
 - [ ] 口语练习
 - [ ] [语法俱乐部](https://llwslc.github.io/grammar-club/content/Preface.html)
@@ -27,13 +27,13 @@
 ## 系统设计
 
 - [ ] [The System Design Primer](https://github.com/donnemartin/system-design-primer/blob/master/README-zh-Hans.md)
-- [ ] [系统设计（卷2）](https://learning-guide.gitbook.io/system-design-interview)
+- [ ] [系统设计（卷 2）](https://learning-guide.gitbook.io/system-design-interview)
 
 ## Go
 
-- [ ] [Go并发](https://antonz.org/go-concurrency/goroutines/)
-- [ ] [Go语言原本](https://golang.design/under-the-hood)
-- [ ] [Go面试宝典](https://golang.design/go-questions/)
+- [ ] [Go 并发](https://antonz.org/go-concurrency/goroutines/)
+- [ ] [Go 语言原本](https://golang.design/under-the-hood)
+- [ ] [Go 面试宝典](https://golang.design/go-questions/)
 
 ## 数据库
 
@@ -42,13 +42,13 @@
 ## 书籍
 
 - [ ] [凤凰架构](https://icyfenix.cn/)
-- [ ] 《高性能MySQL》（v4）
+- [ ] 《高性能 MySQL》（v4）
 - [ ] 《性能之巅》（v2）
 - [ ] 《UNIX 网络编程》
 - [ ] 《程序员修炼之道：通向务实的最高境界》
 - [ ] 《计算机程序的构造和解释》
 - [ ] 《Streaming Systems》
-- [ ] 《算法4》
+- [ ] 《算法 4》
 - [ ] 《什么是数学》
 
 ## 源码学习
@@ -69,16 +69,22 @@
 
 ## 大数据
 
+- [ ] [《数据工程之道》](https://weread.qq.com/web/reader/f1d32fc0813ab8e46g019785)
+
+## 支付
+
+- [ ] 《支付方法论》
+
 ## 工具
 
 - [ ] Emacs
-  - [x] Org-mode 的todo、双链笔记、文学编程、复式记账
+  - [x] Org-mode 的 todo、双链笔记、文学编程、复式记账
   - [ ] Magit 的 git 管理
-  - [ ] Tramp 远程开发（fava渲染成专业终端）
+  - [ ] Tramp 远程开发（fava 渲染成专业终端）
 
 ## 练习项目
 
-- [ ] Rust写一个微信抢红包的服务端
+- [ ] Rust 写一个微信抢红包的服务端
 
 ## 博客
 - [ ] Shopify
